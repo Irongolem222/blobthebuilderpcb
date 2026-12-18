@@ -4,19 +4,19 @@ A custom two-layer NFC business card PCB built around the `NT3H2111W0FHKH` NFC t
 
 ## Bill of Materials (BOM)
 
-| Designator | Part / Value | Qty | Notes |
-| --- | --- | :---: | --- |
-| `U1` | `NT3H2111W0FHKH` | 1 | NFC tag IC |
-| `AE1` | `NFC_Antenna_25x48mm` | 1 | Integrated PCB loop antenna |
-| `D1` | `LED` | 1 | Status indicator LED |
-| `C1` | `220n` | 1 | Supporting capacitor |
-| `R1` | `47` | 1 | Supporting resistor |
+| Designator | Part / Value | LCSC Part # | Qty | Notes |
+| --- | --- | --- | :---: | --- |
+| `U1` | `NT3H2111W0FHKH` | Assigned in `bom.csv` | 1 | NFC tag IC |
+| `AE1` | `NFC_Antenna_25x48mm` | — | 1 | Integrated PCB loop antenna |
+| `D1` | `LED` | `C2296` | 1 | Status indicator LED |
+| `C1` | `220n` | `C21120` | 1 | Supporting capacitor |
+| `R1` | `47` | `C23182` | 1 | Supporting resistor |
 
-Full part numbers and LCSC references are included in `bom.csv` inside the JLCPCB export folder.
+Full part numbers and placement data are included in `bom.csv` and `positions.csv` inside the JLCPCB export folder.
 
 ## JLCPCB Cost Estimate
 
-- **PCB fabrication + assembly quote:** `$[REPLACE_WITH_JLCPCB_SUBTOTAL]` (for `[QTY]` boards, before shipping)
+- **PCB fabrication + assembly quote:** `$[REPLACE_WITH_JLCPCB_SUBTOTAL]` (for `2` assembled boards, Economic PCBA, HASL finish, before shipping)
 - **Shipping:** `$[REPLACE_WITH_SHIPPING]`
 - **Total:** `$[REPLACE_WITH_TOTAL]`
 
